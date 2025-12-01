@@ -48,16 +48,18 @@ No frameworks, no databases — only pure Java.
 
 **Project Management Structure:**
    Library_Management_System
-       ├── Main.java
-       ├── Library.java
-       ├── Book.java
-       └── User.java
+      - Main.java
+      - Library.java
+      - Book.java
+      - User.java
+   
+       
 
 
 **How To Run:**
   Create A Folder and Store the all java files in it 
   Then Open Command prompt / Power shell and Type **javac FolderName/*.java**
-  Check whether all the files have generated **.class ** File
+  Check whether all the files have generated **.class**  File
   Then Type **java FolderName.Main** Executes Main.java
 
 
